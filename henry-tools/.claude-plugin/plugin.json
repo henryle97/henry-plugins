@@ -1,0 +1,11 @@
+{
+  "name": "henry-tools",
+  "version": "0.1.0",
+  "description": "A growing collection of workflow tools and skills for Claude Code. Includes claude-md, a CLAUDE.md creator/updater that replaces the default /init.",
+  "author": {
+    "name": "Henry",
+    "email": "lehoang2797@gmail.com"
+  },
+  "keywords": ["claude-md", "init", "documentation", "workflow"],
+  "license": "MIT"
+}

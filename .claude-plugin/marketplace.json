@@ -1,0 +1,14 @@
+{
+  "name": "henry-plugins",
+  "owner": {
+    "name": "Henry",
+    "email": "lehoang2797@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "henry-tools",
+      "source": "./henry-tools",
+      "description": "A growing collection of workflow tools and skills for Claude Code. Currently includes claude-md, a CLAUDE.md generator that replaces the default /init."
+    }
+  ]
+}
